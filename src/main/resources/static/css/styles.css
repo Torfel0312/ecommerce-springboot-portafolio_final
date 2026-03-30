@@ -1,0 +1,10 @@
+body {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.product-image {
+    height: 220px;
+    object-fit: cover;
+}
+.card, .btn, .form-control, .navbar {
+    border-radius: 1rem !important;
+}
